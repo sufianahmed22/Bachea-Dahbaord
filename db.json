@@ -1,0 +1,46 @@
+{
+    "user": {
+      "id": 1,
+      "name": "Sufian",
+      "avatar": "https://i.pravatar.cc/150?u=64",
+      "points": 1240,
+      "xp": 78
+    },
+    "projects": [
+      {
+        "id": 1,
+        "title": "Build Landing Page",
+        "description": "Responsive marketing site with scroll animations and hero sections",
+        "xp": 450,
+        "status": "In Progress"
+      },
+      {
+        "id": 2,
+        "title": "E-commerce Cart",
+        "description": "Shopping cart with Redux state & localStorage persistence",
+        "xp": 320,
+        "status": "Completed"
+      },
+      {
+        "id": 3,
+        "title": "AI Chatbot UI",
+        "description": "Streaming responses interface with real-time typing indicators",
+        "xp": 680,
+        "status": "Pending"
+      },
+      {
+        "id": 4,
+        "title": "Data Dashboard",
+        "description": "Analytics charts with live WebSocket data feed integration",
+        "xp": 520,
+        "status": "In Progress"
+      }
+    ],
+    "leaderboard": [
+      { "id": 1, "rank": 1, "name": "Ayesha Khan", "score": 4580, "avatar": "https://i.pravatar.cc/150?u=1"  },
+      { "id": 2, "rank": 2, "name": "Ahmed Raza",  "score": 3920, "avatar": "https://i.pravatar.cc/150?u=2"  },
+      { "id": 3, "rank": 3, "name": "Sufian",      "score": 2890, "avatar": "https://i.pravatar.cc/150?u=64" },
+      { "id": 4, "rank": 4, "name": "Fatima Ali",  "score": 2650, "avatar": "https://i.pravatar.cc/150?u=29" }
+    ],
+    "notes": []
+  }
